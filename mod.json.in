@@ -1,7 +1,7 @@
 {
-  "id": "com.example.my_mod",
-  "name": "My Mod",
+  "id": "com.custom.lanca_chilfos",
+  "name": "Lanca de Gelo (Chilfos)",
   "version": "@PROJECT_VERSION@",
-  "author": "You",
-  "description": "An example Dusklight mod"
+  "author": "Voce",
+  "description": "Adiciona a Lanca de Gelo dos Chilfos com animacoes personalizadas."
 }
